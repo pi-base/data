@@ -13,4 +13,4 @@ A base for the topology consists of all singletons $\{a_n\}$ and $\{b_n\}$, toge
 
 for $k\geq 1$.
 
-Each of the basic open sets $U_k,V_k,W_k$ is homeomorphic to {S20}.
+Each of the basic open sets $U_k,V_k,W_k$ is homeomorphic to {S20}, with $a,b,c$ respectively as its unique non-isolated point.
