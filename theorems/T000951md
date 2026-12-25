@@ -1,0 +1,18 @@
+---
+uid: T000951
+if:
+  and:
+    - P000089: true
+    - P000097: true
+then:
+  P000016: true
+---
+
+From {T443} the space is {P36}, and so a (possibly degenerate) interval, hence homeomorphic to one of
+- {S163},
+- {S162},
+- {S25},
+- {S210},
+- {S158}.
+
+From those, only {S162} and {S158} have {P89}, with {S162|P16} and {S158|P16}.
