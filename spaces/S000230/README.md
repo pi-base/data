@@ -17,4 +17,5 @@ for some arbitrary function $f:\omega_1\to\omega$.
 
 See <https://dantopology.wordpress.com/2015/07/01/a-note-on-products-of-sequential-fans> for useful information.
 
-$X$ contains {S131} as a subspace.
+$X$ contains {S131} as a subspace
+and embeds into {S135}.
